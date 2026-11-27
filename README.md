@@ -2,6 +2,11 @@
 
 Assistente de IA que roda no seu próprio computador (Windows 10/11, 64 bits): conversa por texto e voz, Estúdio de imagens, agenda, relatórios de Meta, Google e TikTok Ads, e envio pelo WhatsApp.
 
+## Sobre o projeto
+
+O Assistente é uma IA que roda no seu computador: conversa por texto e voz, Estúdio de imagens, vídeo e música, avatar 3D, agenda com tarefas automáticas, relatórios de Meta, Google e TikTok Ads e envio pelo WhatsApp. Feito em Rust e React (Tauri), com modelos locais.
+
+**Código-fonte:** o repositório do app é privado por enquanto e será aberto quando o Assistente passar no meu teste do dia a dia. Aqui ficam os instaladores de cada versão.
 ## Baixar
 
 Vá em **[Releases](../../releases/latest)** e baixe uma destas opções:
